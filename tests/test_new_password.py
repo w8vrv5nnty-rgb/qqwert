@@ -15,3 +15,8 @@ def test_password_characters():
 Тест, что длина пароля соответствует заданной
 Тест, что два сгенерированных подряд пароля различаются
 """
+
+def test_password_length():
+    for length in [12]:
+        password = generate_password(length)
+        assert len(password) == length
